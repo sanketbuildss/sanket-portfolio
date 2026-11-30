@@ -75,3 +75,158 @@
     background-size: 100% 100% !important;
   }
 }
+
+/* Interactive skill cards */
+
+.skill-card {
+  transition:
+    border-color 400ms var(--ease),
+    background-color 400ms var(--ease);
+}
+
+.skill-card:hover {
+  border-color: var(--accent);
+}
+
+.skill-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background: radial-gradient(
+    circle at 90% 10%,
+    color-mix(in srgb, var(--accent) 13%, transparent),
+    transparent 65%
+  );
+
+  opacity: 0;
+  transition: opacity 500ms var(--ease);
+}
+
+.skill-card:hover .skill-glow,
+.skill-card:active .skill-glow {
+  opacity: 1;
+}
+
+.skill-tag {
+  transition:
+    color 250ms var(--ease),
+    border-color 250ms var(--ease),
+    transform 250ms var(--ease);
+}
+
+.skill-tag:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+
+/* KHARCHIQ project showcase */
+
+.finance-preview {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 440px;
+  margin-inline: auto;
+  padding: clamp(16px, 4vw, 26px);
+  border: 1px solid #303036;
+  border-radius: 30px;
+  background: #09090b;
+  color: #fafafa;
+  color-scheme: dark;
+  --accent: #c6f85a;
+  --text-muted: #a1a1aa;
+  box-shadow:
+    0 40px 100px #00000060,
+    0 0 60px #c6f85a08;
+}
+
+.finance-panel {
+  padding: 16px;
+  border: 1px solid #27272a;
+  border-radius: 18px;
+  background: #141416;
+}
+
+.finance-chart-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+
+.project-halo {
+  position: absolute;
+  inset: 5%;
+  background: radial-gradient(
+    ellipse,
+    color-mix(in srgb, var(--accent) 18%, transparent),
+    transparent 70%
+  );
+  filter: blur(45px);
+  pointer-events: none;
+}
+
+.project-feature {
+  transition:
+    border-color 350ms ease,
+    background-color 350ms ease;
+}
+
+.project-feature:hover {
+  border-color: var(--accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .finance-preview {
+    animation: finance-float 7s ease-in-out infinite;
+  }
+
+  @keyframes finance-float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+}
+
+@media (max-width: 360px) {
+  .finance-panel {
+    padding: 12px;
+  }
+}
+
+
+/* Project action buttons */
+
+.project-secondary-btn {
+  transition:
+    border-color 300ms ease,
+    color 300ms ease,
+    background-color 300ms ease,
+    scale 250ms ease;
+}
+
+.project-secondary-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background-color: color-mix(
+    in srgb,
+    var(--accent) 5%,
+    transparent
+  );
+}
+
+.project-secondary-btn:active {
+  scale: 0.96;
+}
+
+.hero-cta:focus-visible,
+.project-secondary-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+}
+

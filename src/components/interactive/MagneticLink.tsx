@@ -16,6 +16,8 @@ export default function MagneticLink({
     <a
       ref={ref}
       href={href}
+      target={href.startsWith('https://') ? '_blank' : undefined}
+      rel={href.startsWith('https://') ? 'noopener noreferrer' : undefined}
       className={className}
       onPointerMove={(event) => {
         if (
