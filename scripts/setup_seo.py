@@ -72,6 +72,20 @@ website = {
     }
 }
 
+profile_page = {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": url + "#profile",
+    "url": url,
+    "name": title,
+    "mainEntity": {
+        "@id": url + "#person"
+    },
+    "isPartOf": {
+        "@id": url + "#website"
+    }
+}
+
 tags = f"""
     <!-- SEO START -->
     <title>{escape(title)}</title>
@@ -86,8 +100,16 @@ tags = f"""
     <meta property="og:description" content="{escape(description, quote=True)}" />
     <meta property="og:url" content="{escape(url, quote=True)}" />
     <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content="{escape(url, quote=True)}images/social-preview.png" />
+    <meta property="og:image:secure_url" content="{escape(url, quote=True)}images/social-preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Sanket Sharma - Developer and Programming Educator" />
 
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="{escape(url, quote=True)}images/social-preview.png" />
+    <meta name="twitter:image:alt" content="Sanket Sharma Portfolio" />
     <meta name="twitter:title" content="{escape(title, quote=True)}" />
     <meta name="twitter:description" content="{escape(description, quote=True)}" />
 
@@ -99,6 +121,9 @@ tags = f"""
 
     <script type="application/ld+json">
     {json.dumps(website, indent=2)}
+    </script>
+    <script type="application/ld+json">
+    {json.dumps(profile_page, indent=2)}
     </script>
     <!-- SEO END -->
 """
