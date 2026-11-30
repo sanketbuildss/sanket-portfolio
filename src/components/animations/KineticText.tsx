@@ -4,10 +4,9 @@ export default function KineticText({
   text: string
 }) {
   return (
-    <span
-      className="kinetic-word"
-      aria-label={text}
-    >
+    <span className="kinetic-word">
+      <span className="sr-only">{text}</span>
+
       {text.split('').map((letter, index) => (
         <span
           key={index}

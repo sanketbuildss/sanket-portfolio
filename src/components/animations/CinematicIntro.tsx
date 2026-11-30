@@ -9,6 +9,10 @@ import { gsap } from '../../lib/gsap'
 
 
 function skipIntro() {
+  if (typeof window === 'undefined') {
+    return true
+  }
+
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     return true
   }

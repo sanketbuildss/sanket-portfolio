@@ -65,7 +65,8 @@ export default function ScrambleText({
   }, [text])
 
   return (
-    <span aria-label={text}>
+    <span>
+      <span className="sr-only">{text}</span>
       <span aria-hidden="true">{display}</span>
     </span>
   )

@@ -79,6 +79,7 @@ export default function TechIcon({
       color={item.color}
       className="tech-brand-icon shrink-0"
       aria-hidden="true"
+      focusable="false"
     />
   )
 }

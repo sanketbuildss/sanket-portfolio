@@ -95,7 +95,7 @@ export default function NavigationDock() {
             active === id ? 'dock-active' : ''
           }`}
         >
-          <Icon size={20} strokeWidth={1.8} />
+          <Icon size={20} strokeWidth={1.8} aria-hidden="true" focusable="false" />
 
           <span className="dock-tooltip">
             {label}
@@ -116,8 +116,8 @@ export default function NavigationDock() {
         }
       >
         {theme === 'dark'
-          ? <Sun size={20} />
-          : <Moon size={20} />
+          ? <Sun size={20} aria-hidden="true" focusable="false" />
+          : <Moon size={20} aria-hidden="true" focusable="false" />
         }
 
         <span className="dock-tooltip">
