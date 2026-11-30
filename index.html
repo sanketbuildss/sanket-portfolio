@@ -2,9 +2,91 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>sanket-portfolio</title>
+    
+  
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem('portfolio-theme') === 'light'
+            ? 'light'
+            : 'dark';
+      } catch {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    </script>
+
+  
+    <!-- SEO START -->
+    <title>Sanket Sharma | Programming Educator &amp; Developer</title>
+    <meta name="description" content="Explore Sanket Sharma&#x27;s portfolio, a programming educator and aspiring data analyst based in Kota, Rajasthan. Discover technical skills, experience and projects including KHARCHIQ." />
+    <meta name="author" content="Sanket Sharma" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://sanket-sharma.vercel.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sanket Sharma" />
+    <meta property="og:title" content="Sanket Sharma | Programming Educator &amp; Developer" />
+    <meta property="og:description" content="Explore Sanket Sharma&#x27;s portfolio, a programming educator and aspiring data analyst based in Kota, Rajasthan. Discover technical skills, experience and projects including KHARCHIQ." />
+    <meta property="og:url" content="https://sanket-sharma.vercel.app/" />
+    <meta property="og:locale" content="en_IN" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Sanket Sharma | Programming Educator &amp; Developer" />
+    <meta name="twitter:description" content="Explore Sanket Sharma&#x27;s portfolio, a programming educator and aspiring data analyst based in Kota, Rajasthan. Discover technical skills, experience and projects including KHARCHIQ." />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://sanket-sharma.vercel.app/#person",
+  "name": "Sanket Sharma",
+  "url": "https://sanket-sharma.vercel.app/",
+  "jobTitle": "Programming Educator",
+  "description": "Explore Sanket Sharma's portfolio, a programming educator and aspiring data analyst based in Kota, Rajasthan. Discover technical skills, experience and projects including KHARCHIQ.",
+  "workLocation": {
+    "@type": "Place",
+    "name": "Kota, Rajasthan, India"
+  },
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Samyak Computer Classes"
+  },
+  "sameAs": [
+    "https://github.com/sanketbuildss"
+  ],
+  "knowsAbout": [
+    "Python",
+    "C Programming",
+    "C++",
+    "Data Analysis",
+    "SQL",
+    "React",
+    "TypeScript",
+    "Firebase",
+    "Web Development"
+  ]
+}
+    </script>
+
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://sanket-sharma.vercel.app/#website",
+  "name": "Sanket Sharma",
+  "url": "https://sanket-sharma.vercel.app/",
+  "inLanguage": "en-IN",
+  "publisher": {
+    "@id": "https://sanket-sharma.vercel.app/#person"
+  }
+}
+    </script>
+    <!-- SEO END -->
+
   </head>
   <body>
     <div id="root"></div>

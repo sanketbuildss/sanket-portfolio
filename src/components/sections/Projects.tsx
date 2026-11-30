@@ -1,3 +1,4 @@
+import TechIcon from '../ui/TechIcon'
 import { useRef } from 'react'
 import {
   ArrowUpRight,
@@ -171,9 +172,10 @@ export default function Projects() {
               {project.technologies.map(tech => (
                 <span
                   key={tech}
-                  className="mono rounded-full border border-border px-4 py-2 text-xs text-muted"
+                  className="mono inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-xs text-muted"
                 >
-                  {tech}
+                  <TechIcon name={tech} />
+                        {tech}
                 </span>
               ))}
             </div>

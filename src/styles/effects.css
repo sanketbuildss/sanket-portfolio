@@ -1,0 +1,249 @@
+
+/* Advanced visual effects */
+
+@property --beam-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+:is(
+  .skill-card,
+  .project-feature,
+  .experience-main,
+  .teaching-card,
+  .education-card,
+  .finance-preview
+) {
+  isolation: isolate;
+  --spot-x: 50%;
+  --spot-y: 50%;
+}
+
+/* Preserve sticky teaching cards */
+
+:is(
+  .skill-card,
+  .project-feature,
+  .experience-main,
+  .education-card,
+  .finance-preview
+) {
+  position: relative;
+}
+
+/* Interactive spotlight */
+
+:is(
+  .skill-card,
+  .project-feature,
+  .experience-main,
+  .teaching-card,
+  .education-card,
+  .finance-preview
+)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  pointer-events: none;
+
+  background: radial-gradient(
+    280px circle at var(--spot-x) var(--spot-y),
+    color-mix(in srgb, var(--accent) 15%, transparent),
+    transparent 75%
+  );
+
+  opacity: 0;
+  transition: opacity 350ms ease;
+}
+
+.effect-active::before {
+  opacity: 1 !important;
+}
+
+/* Rotating border light */
+
+:is(
+  .skill-card,
+  .project-feature,
+  .experience-main,
+  .teaching-card,
+  .education-card,
+  .finance-preview
+)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 5;
+
+  background: conic-gradient(
+    from var(--beam-angle),
+    transparent 0%,
+    transparent 65%,
+    color-mix(in srgb, var(--accent) 25%, transparent) 78%,
+    var(--accent) 88%,
+    transparent 100%
+  );
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  opacity: 0;
+  transition: opacity 350ms ease;
+}
+
+.effect-active::after {
+  opacity: 1 !important;
+  animation: border-beam 3s linear infinite;
+}
+
+@keyframes border-beam {
+  to {
+    --beam-angle: 360deg;
+  }
+}
+
+/* Dashboard 3D interaction */
+
+.finance-preview {
+  --rotate-x: 0deg;
+  --rotate-y: 0deg;
+
+  transform-style: preserve-3d;
+  transition: transform 450ms cubic-bezier(.2,.8,.2,1);
+}
+
+.finance-preview.effect-active {
+  animation: none;
+
+  transform:
+    perspective(1000px)
+    rotateX(var(--rotate-x))
+    rotateY(var(--rotate-y))
+    scale(1.015);
+}
+
+.finance-preview .finance-panel {
+  transition: transform 450ms ease;
+}
+
+.finance-preview.effect-active .finance-panel {
+  transform: translateZ(12px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .effect-active::after {
+    animation: none;
+  }
+
+  .finance-preview.effect-active,
+  .finance-preview.effect-active .finance-panel {
+    transform: none;
+  }
+}
+
+
+/* Automatic interactive motion */
+
+@property --ambient-x {
+  syntax: '<percentage>';
+  initial-value: 20%;
+  inherits: false;
+}
+
+@property --ambient-y {
+  syntax: '<percentage>';
+  initial-value: 20%;
+  inherits: false;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+  .effect-visible::after {
+    opacity: 0.65;
+    animation: border-beam 5s linear infinite;
+  }
+
+  .effect-visible:not(.effect-active)::before {
+    opacity: 0.7;
+
+    background: radial-gradient(
+      250px circle at var(--ambient-x) var(--ambient-y),
+      color-mix(in srgb, var(--accent) 12%, transparent),
+      transparent 75%
+    );
+
+    animation: ambient-spotlight 7s ease-in-out infinite;
+  }
+
+  .finance-preview.effect-visible:not(.effect-active) {
+    animation: dashboard-ambient-3d 8s ease-in-out infinite;
+  }
+
+  .finance-preview:not(.effect-visible):not(.effect-active) {
+    animation: none;
+  }
+
+  .effect-active::after {
+    opacity: 1;
+    animation-duration: 2s;
+  }
+}
+
+@keyframes ambient-spotlight {
+  0%, 100% {
+    --ambient-x: 15%;
+    --ambient-y: 20%;
+  }
+
+  25% {
+    --ambient-x: 85%;
+    --ambient-y: 20%;
+  }
+
+  50% {
+    --ambient-x: 85%;
+    --ambient-y: 80%;
+  }
+
+  75% {
+    --ambient-x: 15%;
+    --ambient-y: 80%;
+  }
+}
+
+@keyframes dashboard-ambient-3d {
+  0%, 100% {
+    transform:
+      perspective(1200px)
+      rotateX(2deg)
+      rotateY(-3deg)
+      translateY(0);
+  }
+
+  50% {
+    transform:
+      perspective(1200px)
+      rotateX(-2deg)
+      rotateY(3deg)
+      translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .effect-visible::before,
+  .effect-visible::after,
+  .finance-preview {
+    animation: none !important;
+  }
+}
+

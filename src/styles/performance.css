@@ -1,0 +1,29 @@
+
+html.page-hidden *,
+html.page-hidden *::before,
+html.page-hidden *::after {
+  animation-play-state: paused !important;
+}
+
+@media (max-width: 380px) {
+  .navigation-dock .dock-item {
+    width: clamp(25px, 10vw, 36px);
+  }
+}
+
+@media (max-width: 768px) {
+  .liquid-orb {
+    filter: blur(40px);
+  }
+
+  .effect-visible::after {
+    animation-duration: 7s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+}
+

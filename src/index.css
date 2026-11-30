@@ -1,6 +1,11 @@
 @import "tailwindcss";
 @import "./styles/tokens.css";
+@import "./styles/effects.css";
 @import "./styles/motion.css";
+@import "./styles/navigation.css";
+@import "./styles/developer.css";
+@import "./styles/cinematic.css";
+@import "./styles/performance.css";
 
 @theme inline {
   --color-background: var(--bg);

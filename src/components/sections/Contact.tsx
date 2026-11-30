@@ -1,8 +1,8 @@
+import { SiGithub } from 'react-icons/si'
 import { useRef, useState, useEffect } from 'react'
 import {
   ArrowUpRight,
   Mail,
-  GitBranch,
   Copy,
   Check,
 } from 'lucide-react'
@@ -211,7 +211,7 @@ export default function Contact() {
               href={profile.social.github}
               className="contact-row flex items-center gap-4 border-b border-border py-6"
             >
-              <GitBranch size={26} className="text-accent" />
+              <SiGithub size={26} className="text-accent" />
 
               <div className="flex-1">
                 <p className="mono text-[10px] tracking-widest text-muted">

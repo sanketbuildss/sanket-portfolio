@@ -1,0 +1,254 @@
+
+/* Developer terminal */
+
+.terminal-heading {
+  max-width: 800px;
+  margin-bottom: 40px;
+}
+
+.terminal-label {
+  color: var(--accent);
+  font-size: 11px;
+  letter-spacing: .2em;
+}
+
+.terminal-heading h2 {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 7vw, 100px);
+  font-weight: 700;
+  letter-spacing: -.06em;
+  line-height: 1.05;
+  margin: 20px 0;
+}
+
+.terminal-heading h2 span {
+  color: var(--accent);
+}
+
+.terminal-heading p {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.developer-terminal {
+  width: 100%;
+  max-width: 1000px;
+  margin-inline: auto;
+  background: #09090b;
+  color: #fafafa;
+  border: 1px solid #303036;
+  border-radius: 22px;
+  overflow: hidden;
+  font-family: var(--font-mono);
+  box-shadow: 0 20px 80px #00000030;
+}
+
+.terminal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px;
+  background: #18181b;
+  border-bottom: 1px solid #27272a;
+  font-size: 11px;
+  color: #a1a1aa;
+}
+
+.terminal-dots {
+  display: flex;
+  gap: 7px;
+}
+
+.terminal-dots span {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.terminal-dots span:nth-child(1) {
+  background: #ff5f57;
+}
+
+.terminal-dots span:nth-child(2) {
+  background: #febc2e;
+}
+
+.terminal-dots span:nth-child(3) {
+  background: #28c840;
+}
+
+.terminal-output {
+  height: 320px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 24px;
+  font-size: 13px;
+  line-height: 1.8;
+  scrollbar-width: thin;
+  scrollbar-color: #3f3f46 transparent;
+}
+
+.terminal-command,
+.terminal-output > div {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-bottom: 10px;
+}
+
+.terminal-command {
+  color: #c6f85a;
+  margin-top: 18px;
+}
+
+.terminal-output > .terminal-output {
+  height: auto;
+  padding: 0;
+  color: #d4d4d8;
+  overflow: visible;
+}
+
+.terminal-input-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid #27272a;
+}
+
+.terminal-input-row > span {
+  color: #c6f85a;
+  font-weight: 700;
+}
+
+.terminal-input-row input {
+  flex: 1;
+  min-width: 0;
+  outline: none;
+  border: 0;
+  background: transparent;
+  color: #fafafa;
+  font: inherit;
+  font-size: 16px;
+}
+
+.terminal-input-row button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 0;
+  background: #c6f85a;
+  color: #09090b;
+  cursor: pointer;
+}
+
+.terminal-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 24px 20px;
+}
+
+.terminal-quick-actions button {
+  padding: 7px 12px;
+  border: 1px solid #303036;
+  border-radius: 8px;
+  background: #18181b;
+  color: #a1a1aa;
+  font-size: 11px;
+  cursor: pointer;
+  transition: color .2s, border-color .2s;
+}
+
+.terminal-quick-actions button:hover {
+  color: #c6f85a;
+  border-color: #c6f85a;
+}
+
+.developer-terminal button:focus-visible,
+.terminal-input-row input:focus-visible {
+  outline: 2px solid #c6f85a;
+  outline-offset: 3px;
+}
+
+/* Magnetic cursor */
+
+.magnetic-cursor-dot,
+.magnetic-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 8000;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s;
+}
+
+.magnetic-cursor-dot::after {
+  content: '';
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  transform: translate(-50%, -50%);
+}
+
+.magnetic-cursor-ring span {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width .3s, height .3s, background .3s;
+}
+
+.cursor-visible {
+  opacity: 1;
+}
+
+.cursor-interactive span {
+  width: 58px;
+  height: 58px;
+  background: color-mix(
+    in srgb,
+    var(--accent) 12%,
+    transparent
+  );
+}
+
+@media (max-width: 600px) {
+  .terminal-output {
+    height: 270px;
+    padding: 16px;
+    font-size: 12px;
+  }
+
+  .terminal-header {
+    padding: 14px;
+    font-size: 10px;
+  }
+
+  .terminal-input-row {
+    padding: 12px 16px;
+  }
+
+  .terminal-quick-actions {
+    padding: 0 16px 16px;
+  }
+}
+
+@media (hover: none),
+       (pointer: coarse),
+       (prefers-reduced-motion: reduce) {
+  .magnetic-cursor-dot,
+  .magnetic-cursor-ring {
+    display: none;
+  }
+}
+

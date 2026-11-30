@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Production security
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+.vercel
+*.tar.gz
+*.zip

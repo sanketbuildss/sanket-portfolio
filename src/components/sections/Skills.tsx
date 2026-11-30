@@ -1,3 +1,4 @@
+import TechIcon from '../ui/TechIcon'
 import { useRef } from 'react'
 import {
   Code2,
@@ -105,8 +106,9 @@ export default function Skills() {
                     {group.skills.map(skill => (
                       <span
                         key={skill}
-                        className="skill-tag mono rounded-full border border-border px-4 py-2 text-xs text-muted"
+                        className="skill-tag mono inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 text-xs text-muted"
                       >
+                        <TechIcon name={skill} />
                         {skill}
                       </span>
                     ))}

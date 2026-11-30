@@ -1,0 +1,255 @@
+
+/* Cinematic background */
+
+#root {
+  position: relative;
+  isolation: isolate;
+}
+
+.cinematic-background {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  pointer-events: none;
+
+  --depth-x: 0px;
+  --depth-y: 0px;
+}
+
+.cinematic-grid {
+  position: absolute;
+  inset: -30%;
+  background-image:
+    linear-gradient(
+      var(--border) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      var(--border) 1px,
+      transparent 1px
+    );
+
+  background-size: 70px 70px;
+  opacity: .12;
+
+  transform:
+    perspective(650px)
+    rotateX(25deg)
+    translateY(-5%);
+}
+
+.cinematic-depth {
+  position: absolute;
+  inset: 0;
+
+  transform: translate3d(
+    var(--depth-x),
+    var(--depth-y),
+    0
+  );
+
+  transition: transform 1s ease-out;
+}
+
+/* Liquid organic glow */
+
+.liquid-orb {
+  position: absolute;
+  width: clamp(180px, 35vw, 480px);
+  aspect-ratio: 1;
+
+  background: var(--accent);
+  filter: blur(85px);
+  opacity: .055;
+
+  border-radius: 42% 58% 65% 35%;
+
+  animation:
+    liquid-morph 18s ease-in-out infinite;
+}
+
+.liquid-orb-one {
+  top: -10%;
+  right: -8%;
+}
+
+.liquid-orb-two {
+  bottom: -15%;
+  left: -10%;
+  animation-delay: -6s;
+}
+
+.liquid-orb-three {
+  top: 40%;
+  left: 45%;
+  opacity: .025;
+  animation-delay: -12s;
+}
+
+@keyframes liquid-morph {
+  0%, 100% {
+    border-radius: 42% 58% 65% 35%;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+
+  33% {
+    border-radius: 65% 35% 40% 60%;
+    transform: translate3d(25px, -35px, 0) rotate(40deg);
+  }
+
+  66% {
+    border-radius: 30% 70% 55% 45%;
+    transform: translate3d(-30px, 25px, 0) rotate(-30deg);
+  }
+}
+
+.cinematic-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 25%,
+    var(--bg) 100%
+  );
+  opacity: .4;
+}
+
+/* Technology marquee */
+
+.technology-marquee {
+  position: relative;
+  overflow: hidden;
+  padding: 28px 0;
+
+  border-block: 1px solid var(--border);
+
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+
+  animation: technology-scroll 40s linear infinite;
+  animation-play-state: paused;
+}
+
+.marquee-visible .marquee-track {
+  animation-play-state: running;
+}
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-inline: 22px;
+
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: clamp(20px, 3vw, 34px);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.marquee-item svg {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.marquee-star {
+  color: var(--accent);
+  font-size: 20px;
+  margin-left: 20px;
+}
+
+@keyframes technology-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (hover: hover) {
+  .technology-marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+/* Section entrance */
+
+.section-entered {
+  animation: cinematic-section-enter .85s ease-out both;
+}
+
+@keyframes cinematic-section-enter {
+  from {
+    opacity: .65;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Mobile performance */
+
+@media (max-width: 768px) {
+  .cinematic-grid {
+    background-size: 45px 45px;
+    opacity: .08;
+  }
+
+  .liquid-orb {
+    filter: blur(55px);
+  }
+
+  .liquid-orb-three {
+    display: none;
+  }
+
+  .technology-marquee {
+    padding: 20px 0;
+  }
+
+  .marquee-item {
+    gap: 12px;
+    padding-inline: 15px;
+  }
+
+  .marquee-item svg {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquid-orb,
+  .marquee-track,
+  .section-entered {
+    animation: none !important;
+  }
+
+  .cinematic-depth {
+    transform: none;
+    transition: none;
+  }
+
+  .technology-marquee {
+    overflow-x: auto;
+  }
+}
+
