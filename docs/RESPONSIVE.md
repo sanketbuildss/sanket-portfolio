@@ -1,0 +1,2 @@
+# Responsive
+Mobile 320–767px: single column, native vertical project list, no cursor effects or pinned scroll. Tablet 768–1023px: two-column cards where space allows. Desktop >=1024px: editorial grid and optional pinned horizontal rail. Use clamp typography and fluid gutters 16–64px. Test 320, 360, 390, 768, 1024, 1440 widths, landscape and 200% zoom. No horizontal overflow except explicitly scrollable controls.

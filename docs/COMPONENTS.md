@@ -1,0 +1,2 @@
+# Components
+AppShell, Header, MobileMenu, Footer, ThemeToggle, SkipLink, Hero, OrbitalGraphic, SectionHeading, AboutGrid, ProjectCard, ProjectRail, CaseStudy, TeachingTimeline, SkillGroup, EducationBlock, ContactCTA, ScrollProgress, Reveal, ErrorBoundary, NotFound. Props typed; reusable UI independent of content. Motion components own cleanup. Use buttons for actions and anchors for navigation. Test keyboard and touch states.

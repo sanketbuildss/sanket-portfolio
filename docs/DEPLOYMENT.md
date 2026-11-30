@@ -1,0 +1,2 @@
+# Deployment
+Create personal GitHub repo, push main, import in Vercel browser dashboard. Framework Vite; build npm run build; output dist; install npm ci. SPA rewrite configured in vercel.json. Preview branches before production merge. Use free vercel.app subdomain subject to availability. Hobby is intended for personal non-commercial use and has limits; verify eligibility before launch. No paid domain or services. User must authorize accounts. Roll back via Vercel deployment history or git revert.

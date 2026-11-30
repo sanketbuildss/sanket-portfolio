@@ -1,0 +1,2 @@
+# SEO
+Unique title and description for home and each case study; canonical URLs after deployment domain known. Open Graph image from actual portfolio artwork. robots.txt and sitemap.xml generated from verified routes. Semantic headings and Person structured data with verified fields only. Static SPA metadata may be insufficient for some crawlers; test prerendering or static HTML generation before launch. Do not promise ranking.

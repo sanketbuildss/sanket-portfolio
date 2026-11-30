@@ -1,0 +1,2 @@
+# Security
+No secrets in VITE_ variables; they are public. No auth or backend required. Avoid unsafe HTML and untrusted MDX. External links use safe rel attributes when opening new tabs. Keep lockfile and audit dependencies; review fixes before applying. Configure security headers including nosniff, referrer policy and tested CSP. Never commit tokens, personal contact details without approval or private screenshots.

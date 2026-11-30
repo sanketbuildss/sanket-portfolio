@@ -1,0 +1,2 @@
+# Git workflow
+Initialize after scaffold, configure user name/email locally, add .gitignore for node_modules, dist, .env*, logs and backups. Use main and short feature branches. Review git status and git diff before commits. Commit each verified phase with descriptive message. Authenticate GitHub using supported browser/SSH workflow; never paste tokens into chat. Push only after user authorization. No force push. Use git revert for shared history rollback.

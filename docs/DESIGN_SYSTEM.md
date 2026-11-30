@@ -1,0 +1,2 @@
+# Design system
+Use CSS variables as single source of truth; see DESIGN_TOKENS. Space Grotesk display, Inter body, JetBrains Mono labels; self-host licensed fonts or use system fallback. Twelve-column desktop, eight tablet, four mobile. Max content width 1440px. Body 16–18px, readable line length 65ch. Buttons have visible focus, minimum 44px touch target, consistent states. Cards use thin borders, restrained radius and no decorative shadows.

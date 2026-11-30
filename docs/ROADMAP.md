@@ -1,0 +1,2 @@
+# Roadmap
+0 documentation (this package). 1 Termux preflight, scaffold, lint/test/build. 2 tokens, theme and shell. 3 real content and core pages. 4 scroll motion and responsive fallbacks. 5 optional interactions/3D only if budgets pass. 6 accessibility, SEO, testing. 7 GitHub/Vercel preview and production. Each phase ends with build, manual check, commit and backup. No phase marked implemented until verified.

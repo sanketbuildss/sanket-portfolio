@@ -1,0 +1,2 @@
+# Testing
+Vitest for content validation, theme helpers and components; React Testing Library for navigation and controls. Manual Android Chrome checks for scroll, touch, rotation, theme, reduced motion and links. Run npm run lint, npm run test, npm run build. Test direct case-study URL on Vercel preview, 404, keyboard, contrast and no console errors. Browser automation optional via cloud CI, not required on Termux.

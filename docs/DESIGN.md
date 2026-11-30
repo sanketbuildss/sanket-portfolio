@@ -1,0 +1,2 @@
+# Visual design
+Creative editorial brutalism, cinematic motion and asymmetrical grid. Default near-black with electric lime accent, off-white text and thin borders. No profile photo, generic skill bars, excessive gradients or stock imagery. Hero: oversized two-line name with abstract orbital graphic. Work: large numbered project panels with real screenshots. Teaching: layered timeline. Contact: oversized closing statement. Light mode preserves hierarchy with darker green accent.

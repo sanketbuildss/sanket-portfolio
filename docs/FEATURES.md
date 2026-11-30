@@ -1,0 +1,2 @@
+# Features
+P0: responsive navigation, hero, about, project gallery and details, teaching, education, skills, contact, theme toggle, reduced-motion support. P1: scroll progress, text reveals, desktop horizontal project sequence, stacked timeline, resume download when PDF supplied. P2: command palette, terminal, optional 3D. GitHub links use verified URLs, not live API dependency. Contact uses verified mailto and social links; no fake submission form. Every optional feature must degrade gracefully.

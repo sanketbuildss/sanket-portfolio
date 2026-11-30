@@ -1,0 +1,2 @@
+# Product requirements
+Audience: recruiters, students and collaborators. Goals: communicate identity within 10 seconds, demonstrate real projects and enable contact. MVP: home, about, work, project detail, teaching, skills, contact, theme toggle and accessible motion. Optional after MVP: terminal, command palette and 3D. No auth, database, paid API or admin dashboard. Acceptance: all navigation works, verified content only, responsive at 360–1440px, keyboard accessible, production build passes.

@@ -1,0 +1,2 @@
+# Development workflow
+Use small copy-paste shell blocks and quoted heredocs. Inspect pwd and existing files before writing. Pin resolved dependencies with package-lock.json. TypeScript strict, ESLint, consistent formatting. Prefer small components and no duplicated tokens. Use npm ci for reproducible builds. Never overwrite user changes without backup. Record errors and fixes. No laptop-only steps; browser dashboard for account setup.

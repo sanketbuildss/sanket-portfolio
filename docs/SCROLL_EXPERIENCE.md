@@ -1,0 +1,2 @@
+# Scroll storyboard
+Hero: name reveal once, orbital drift subtle; scroll progress begins. About: line reveal at viewport entry, no pin. Work: desktop >=1024px optional pinned rail, travel equals rail overflow, release at final card; mobile vertical cards. Teaching: desktop sticky stacked cards with readable content, mobile normal timeline. Skills: stagger once. Contact: simple reveal. Native scroll and keyboard remain functional; reduced motion uses static layouts. No blank scroll gaps; test resize and back navigation.

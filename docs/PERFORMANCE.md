@@ -1,0 +1,2 @@
+# Performance
+Targets: LCP <=2.5s, INP <=200ms, CLS <=0.1 at 75th percentile when field data exists. Initial JS target <=200KB gzip excluding deferred optional features; measure rather than assume. Responsive WebP/AVIF, dimensions reserved, lazy below fold. Avoid autoplay video, defer 3D, pause offscreen effects. Test on actual Android and throttled network. Lighthouse mobile target >=90 performance, not a guarantee.

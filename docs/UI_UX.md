@@ -1,0 +1,2 @@
+# UX
+Visitor journey: identity → evidence → skills and teaching → contact. Sticky header with accessible mobile menu; skip link; active section indicator. Native scrolling remains usable. Project cards link to case studies with clear back navigation. Theme choice persists locally. No mandatory intro or scroll hijacking. Loading states only for real asynchronous work; errors offer recovery. Contact and resume links clearly describe destinations.

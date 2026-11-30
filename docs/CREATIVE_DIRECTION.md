@@ -1,0 +1,2 @@
+# Creative direction — Digital Identity
+Narrative: Teach → Build → Analyze. Visual motif: orbital lines and technical annotations, representing knowledge in motion. Opening: bold name, abstract geometry, editorial labels. Chapter 02: concise personal story. Chapter 03: real project evidence. Chapter 04: teaching and toolkit. Finale: clear contact. Use asymmetry and negative space; one dominant visual per viewport. No imitation of specific sites. Awwwards-inspired quality is an aspiration, not an award claim.

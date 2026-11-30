@@ -1,0 +1,2 @@
+# Animation implementation
+GSAP context or useGSAP scoped to component; revert on unmount. Register ScrollTrigger once. Animate transform and opacity, avoid layout thrash. Refresh after fonts/images settle. Use matchMedia for desktop/mobile/reduced motion. No permanent RAF loops offscreen. Intro optional, first visit only, max 700ms, never blocks navigation. Route transitions must not delay focus restoration.

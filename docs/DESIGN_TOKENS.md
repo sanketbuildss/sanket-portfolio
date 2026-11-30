@@ -1,0 +1,2 @@
+# Tokens
+Dark: bg #09090B, surface #141416, text #FAFAFA, muted #A1A1AA, accent #C6F85A, border #27272A. Light: bg #FAFAF7, surface #FFFFFF, text #18181B, muted #52525B, accent #365314, border #D4D4D8. Accent button dark text in dark theme, white text in light theme. Space scale 4/8/12/16/24/32/48/64/96/128px. Radius 0/4/8/16px. Hero clamp(3rem,10vw,9rem), section clamp(2rem,5vw,4rem), body 1rem. Verify actual contrast; decorative borders need not serve as sole control boundary.

@@ -1,0 +1,2 @@
+# Wireframes
+Desktop: header [SS. | About Work Teaching Contact | Theme]; hero [oversized name 8 cols | orbital 4 cols]; about [story 8 | facts 4]; work [full-width project rail]; teaching [sticky title 4 | timeline 8]; toolkit [grouped skills]; footer [large CTA + links]. Mobile: header/logo/menu, stacked hero/name/orbit/CTA, story, vertical projects, timeline, skills, contact. Case study: back link, title, status, screenshot, problem, approach, features, stack, lessons, verified links. No photo.

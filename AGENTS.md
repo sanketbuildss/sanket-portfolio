@@ -1,0 +1,2 @@
+# Agent instructions
+Read all docs before editing. Follow design tokens and architecture; do not silently change stack. Use TypeScript strict mode, semantic HTML and accessible controls. Never fabricate achievements, links, employment dates or metrics. Keep unverified content unpublished. Run lint, tests and build before each phase checkpoint. Do not commit secrets or generated dist. Ask before paid services, destructive commands or major scope changes. Provide copy-paste Termux commands in small batches. Update affected docs when decisions change.

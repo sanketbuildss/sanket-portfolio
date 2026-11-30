@@ -1,0 +1,2 @@
+# Interactions
+Hover-capable fine pointer only: magnetic CTA max 6px, subtle spotlight, optional custom cursor never hides native pointer on controls. Touch: normal tap feedback. Project card reveal never hides title or link. Theme switch 200ms, no full-screen flash. Optional command palette Ctrl/Cmd+K with Escape and focus restore. Optional terminal supports help, about, projects, contact; no shell execution or external commands.
