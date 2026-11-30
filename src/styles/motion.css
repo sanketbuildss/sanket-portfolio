@@ -1,0 +1,77 @@
+.kinetic-word {
+  display: inline-block;
+  perspective: 800px;
+}
+
+.kinetic-letter {
+  transform-origin: bottom center;
+  backface-visibility: hidden;
+}
+
+.hero-cta {
+  color: var(--accent-text);
+  transition:
+    box-shadow 300ms var(--ease),
+    scale 250ms var(--ease);
+}
+
+.hero-cta:hover {
+  box-shadow: 0 0 30px
+    color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+.hero-cta:active {
+  scale: 0.96;
+}
+
+.scroll-arrow {
+  animation: scroll-bounce 2s ease-in-out infinite;
+}
+
+@keyframes scroll-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(7px);
+  }
+}
+
+.fill-line {
+  width: fit-content;
+
+  background-image: linear-gradient(
+    var(--text),
+    var(--text)
+  );
+
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: color-mix(
+    in srgb,
+    var(--text) 30%,
+    var(--bg)
+  );
+}
+
+.fill-accent {
+  background-image: linear-gradient(
+    var(--accent),
+    var(--accent)
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-arrow {
+    animation: none;
+  }
+
+  .fill-line {
+    background-size: 100% 100% !important;
+  }
+}
