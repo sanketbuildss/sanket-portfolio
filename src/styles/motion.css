@@ -230,3 +230,211 @@
   outline-offset: 5px;
 }
 
+
+/* Experience and education */
+
+.experience-decoration {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  top: -150px;
+  right: -150px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--accent) 15%, transparent),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.teaching-card {
+  position: sticky;
+  box-shadow: 0 -12px 35px #00000015;
+  transition: border-color 350ms ease;
+}
+
+.teaching-card:hover {
+  border-color: var(--accent);
+}
+
+.education-track {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 12px;
+  width: 2px;
+  background: var(--border);
+}
+
+.education-progress {
+  width: 100%;
+  height: 100%;
+  background: var(--accent);
+  box-shadow: 0 0 12px
+    color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+.education-node {
+  position: absolute;
+  top: 36px;
+  left: 5px;
+  width: 16px;
+  height: 16px;
+  border: 3px solid var(--bg);
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.education-card {
+  transition:
+    border-color 350ms ease,
+    background-color 350ms ease;
+}
+
+.education-card:hover {
+  border-color: var(--accent);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .status-dot {
+    animation: status-pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes status-pulse {
+    0%, 100% {
+      box-shadow: 0 0 0 0
+        color-mix(in srgb, var(--accent) 35%, transparent);
+    }
+
+    50% {
+      box-shadow: 0 0 0 5px transparent;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .teaching-card {
+    position: relative;
+    top: auto !important;
+  }
+}
+
+
+/* Cinematic contact section */
+
+.contact-arrow {
+  width: clamp(26px, 7vw, 100px);
+  height: auto;
+  transition: transform 500ms ease;
+}
+
+.contact-title:hover .contact-arrow {
+  transform: translate(8px, -8px) rotate(8deg);
+}
+
+.contact-row {
+  transition:
+    border-color 350ms ease,
+    background-color 350ms ease;
+}
+
+.contact-row:hover {
+  border-color: var(--accent);
+}
+
+.contact-copy {
+  cursor: pointer;
+  transition:
+    color 300ms ease,
+    border-color 300ms ease,
+    background-color 300ms ease,
+    transform 250ms ease;
+}
+
+.contact-copy:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.contact-copy:active {
+  transform: scale(0.9);
+}
+
+.contact-link-arrow {
+  transition: transform 350ms ease;
+}
+
+.contact-row:hover .contact-link-arrow {
+  transform: translate(5px, -5px);
+}
+
+/* Cinematic footer */
+
+.footer-name {
+  font-size: clamp(1.5rem, 10.3vw, 10rem);
+  color: color-mix(
+    in srgb,
+    var(--text) 18%,
+    var(--bg)
+  );
+  transition: color 500ms ease;
+}
+
+.footer-name:hover {
+  color: var(--text);
+}
+
+.back-to-top {
+  transition:
+    color 300ms ease,
+    border-color 300ms ease;
+}
+
+.back-to-top:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.back-to-top svg {
+  transition: transform 350ms ease;
+}
+
+.back-to-top:hover svg {
+  transform: translateY(-4px);
+}
+
+.contact-copy:focus-visible,
+.contact-row:focus-visible,
+.back-to-top:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+}
+
+@media (max-width: 380px) {
+  .contact-title {
+    font-size: clamp(2.5rem, 11vw, 3.2rem);
+  }
+
+  .contact-title .kinetic-word {
+    letter-spacing: -0.08em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-arrow,
+  .contact-link-arrow,
+  .back-to-top svg,
+  .contact-copy {
+    transition: none;
+  }
+}
+
