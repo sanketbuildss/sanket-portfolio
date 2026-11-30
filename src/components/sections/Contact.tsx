@@ -211,7 +211,7 @@ export default function Contact() {
               href={profile.social.github}
               className="contact-row flex items-center gap-4 border-b border-border py-6"
             >
-              <SiGithub size={26} className="text-accent" />
+              <SiGithub size={26} className="text-accent"  aria-hidden="true" focusable="false" />
 
               <div className="flex-1">
                 <p className="mono text-[10px] tracking-widest text-muted">
